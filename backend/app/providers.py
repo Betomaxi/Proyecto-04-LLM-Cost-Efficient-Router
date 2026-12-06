@@ -129,12 +129,19 @@ def _generate_gemini(
         raise ProviderError(f"{provider} returned an empty response.")
     usage: Any = getattr(response, "usage_metadata", None)
     parts = getattr(response, "parts", [None])
+    thoughts = None
+    for x in parts:
+        if x.thought:
+            thoughts = getattr(x, "text", None)
+            break
+        else:
+         x = None
     return Generation(
         text=text.strip(),
         input_tokens=_optional_int(getattr(usage, "prompt_token_count", None)),
         output_tokens=_optional_int(getattr(usage, "candidates_token_count", None)),
         thought_tokens=_optional_int(getattr(usage, "thoughts_token_count", None)),
-        thoughts=getattr(parts[0], "text") if parts[0].thought else getattr(parts[1],"text"),
+        thoughts=thoughts,
     )
 
 
