@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Direct definition",
+    "expected_tier": "cheap",
+    "prompt": "What is a health check endpoint?"
+  },
+  {
+    "name": "Short concept",
+    "expected_tier": "cheap",
+    "prompt": "Explain what a reverse proxy does in one paragraph."
+  },
+  {
+    "name": "Component comparison",
+    "expected_tier": "medium",
+    "prompt": "Compare a relational database and a document database for a small inventory service. Explain the main trade-offs."
+  },
+  {
+    "name": "API design",
+    "expected_tier": "medium",
+    "prompt": "Design a basic REST API for managing architecture review requests, including endpoints, validation, and error responses."
+  },
+  {
+    "name": "Multi-constraint architecture",
+    "expected_tier": "premium",
+    "prompt": "Design an end-to-end multi-cloud architecture for a cost-sensitive LLM router. Compare alternatives for routing, data privacy, failover, observability, and scaling, then justify the trade-offs."
+  },
+  {
+    "name": "Migration and scaling",
+    "expected_tier": "premium",
+    "prompt": "Propose a migration plan from a single-instance API to an autoscaling architecture under unpredictable traffic. Include rollout stages, failure modes, cost controls, and measurable success criteria."
+  }
+]
