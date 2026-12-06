@@ -76,4 +76,4 @@ Request and response history is stored locally in `backend/data/router.db` and c
 - [Architecture and project report](docs/architecture-project.md)
 - [Evaluation report](docs/evaluation-report.md)
 - [Project requirement traceability](docs/traceability.md)
-- [Video demonstration URL](#tbd) - is still uploading then permission can be granted to generate the url.
+- [Video demonstration URL](https://drive.google.com/file/d/1b9W6rMZjZWePisdBf9qSa7ljKG6WJj8j/view?usp=sharing)
